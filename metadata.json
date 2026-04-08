@@ -1,0 +1,5 @@
+{
+  "name": "Phrasal Power A-Z",
+  "description": "A child-friendly English learning app for secondary students to master phrasal verbs through interactive lessons, practice, and speaking exercises.",
+  "requestFramePermissions": ["microphone"]
+}
